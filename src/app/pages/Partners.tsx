@@ -173,9 +173,20 @@ export function Partners() {
           items: [
             {
               id: "al-1-a",
-              title: "treningi w KJ Erren - Szumawa",
+              title: "Treningi Ośrodek jeździecki Łoś",
               fullText: "",
-              images: [],
+              images: [
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/1.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/2.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/3.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/4.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/5.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/6.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/7.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/8.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/9.JPG",
+                "pages/partners/programs/aktywni-lokalnie/piaseczno-na-koniu/osrodek-los/10.JPG",
+              ],
               instagramEmbedCode: ""
             },
             {
@@ -419,6 +430,10 @@ export function Partners() {
                 "pages/partners/programs/aktywni-lokalnie/treningi/madzia_i_iga/11.jpeg",
                 "pages/partners/programs/aktywni-lokalnie/treningi/madzia_i_iga/12.jpeg",
                 "pages/partners/programs/aktywni-lokalnie/treningi/madzia_i_iga/13.jpeg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/madzia_i_iga/14.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/madzia_i_iga/15.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/madzia_i_iga/16.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/madzia_i_iga/17.jpg",
               ],
               instagramEmbedCode: ""
             },
@@ -430,6 +445,46 @@ export function Partners() {
                 "pages/partners/programs/aktywni-lokalnie/treningi/4_listopad_2026/1.jpg",
                 "pages/partners/programs/aktywni-lokalnie/treningi/4_listopad_2026/2.jpg",
                 "pages/partners/programs/aktywni-lokalnie/treningi/4_listopad_2026/3.jpg",
+              ],
+              instagramEmbedCode: ""
+            },
+            {
+              id: "al-1-i",
+              title: "14 listopad 2026",
+              fullText: "W ramach programu Ministerstwa Sportu i Turystyki oraz Fundacji Orły Sportu Aktywni Lokalnie zawodniczki i zawodnicy Fundacji Grzegorza Kubiaka -Rozwój i Pasja biorą udział w zajęciach sportowych z treningiem ujeżdżeniowo-skokowym. Uczestnicy pod okiem doświadczonego trenera Grzegorza Kubiaka doskonalą swe umiejętności zarówno w zakresie ujeżdżenia jak i techniki skoków. Treningi odbywają się cyklicznie 3-5 razy w tygodniu.",
+              images: [
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/1.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/2.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/3.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/4.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/5.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/6.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/7.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/8.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/9.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/10.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/11.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/12.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/13.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/14.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/15.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/16.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/17.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/18.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/19.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/20.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/14_listopad_2026/21.jpg",
+              ],
+              instagramEmbedCode: ""
+            },
+            {
+              id: "al-1-j",
+              title: "17 listopad 2026",
+              fullText: "W ramach programu Ministerstwa Sportu i Turystyki oraz Fundacji Orły Sportu Aktywni Lokalnie zawodniczki i zawodnicy Fundacji Grzegorza Kubiaka -Rozwój i Pasja biorą udział w zajęciach sportowych z treningiem ujeżdżeniowo-skokowym. Uczestnicy pod okiem doświadczonego trenera Grzegorza Kubiaka doskonalą swe umiejętności zarówno w zakresie ujeżdżenia jak i techniki skoków. Treningi odbywają się cyklicznie 3-5 razy w tygodniu.",
+              images: [
+                "pages/partners/programs/aktywni-lokalnie/treningi/17_listopad_2026/1.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/17_listopad_2026/2.jpg",
+                "pages/partners/programs/aktywni-lokalnie/treningi/17_listopad_2026/3.jpg",
               ],
               instagramEmbedCode: ""
             }
@@ -716,6 +771,15 @@ export function Partners() {
                 "/pages/partners/programs/wielki-mistrz/trening-z-mistrzem/technikum-hodowli/11.jpeg",
               ],
               instagramEmbedCode: ""
+            },
+            {
+              id: "wm-2-k",
+              title: "Trening w Siedliskach",
+              fullText: "",
+              images: [
+                "/pages/partners/programs/wielki-mistrz/trening-z-mistrzem/siedliska_26_11_2026/1.jpg",
+              ],
+              instagramEmbedCode: ""
             }
           ]
         },
@@ -892,6 +956,13 @@ export function Partners() {
                   "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/44.jpg",
                   "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/45.jpg",
                   "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/46.jpg",
+                  "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/47.jpg",
+                  "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/48.jpg",
+                  "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/49.jpg",
+                  "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/50.jpg",
+                  "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/51.jpg",
+                  "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/52.jpg",
+                  "/pages/partners/programs/minigrant-piaseczno/jezdziectwo/treningi/53.jpg",
                ],
               instagramEmbedCode: ""
             },
